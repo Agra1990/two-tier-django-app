@@ -1,0 +1,30 @@
+1  systemctl start docker
+    2  systemctl status docker
+    3  docker create network mynw
+    4  docker network ls
+    5  docker network create mynw
+    6  docker network ls
+    7  dockr build -t myapp .
+    8  docker build -t myapp .
+    9  docker images
+   10  docker run --network mynw -d -p 8000:8000 myapp
+   11  docker ps
+   12  $ docker run --network mynw -d -p 5432  -e POSTGRES_PASSWORD=mypassword -e POSTGRES_USER=myuser --name postgres
+   13  $ docker run --name postgres --network mynw -d -p 5432  -e POSTGRES_PASSWORD=mypassword -e POSTGRES_USER=myuser postgres
+   14  $ docker run --name postgres --network mynw -d -p 5432:5432  -e POSTGRES_PASSWORD=mypassword -e POSTGRES_USER=myuser postgres
+   15  docker run --name postgres --network mynw -d -p 5432:5432 -e POSTGRES_PASSWORD=mypassword -e POSTGRES_USER=myuser postgres
+   16  docker ps
+   17  docker logs
+   18  docker logs 7d8d953c8e48
+   19  docker ps
+   20  docker logs dfc4834ab556
+   21  docker ps
+   22  docker stop 7d8d953c8e48
+   23  docker rm  7d8d953c8e48
+   24  docker ps
+   25  docker run --name postgres-service  --network mynw -d -p 5432:5432 -e POSTGRES_PASSWORD=mypassword -e POSTGRES_USER=myuser postgres
+   26  docker ps
+   27  docker logs 9ff36ca47ddb
+   28  docker ps
+   29  docker logs dfc4834ab556
+   30  history 
